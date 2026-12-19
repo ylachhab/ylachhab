@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="90" height="28" viewBox="0 0 90 28">
+  <!-- Technology mark from Simple Icons. -->
+  <rect x=".5" y=".5" width="89" height="27" rx="8" fill="#FCE5E8" stroke="#EDC5CC"/>
+  <path fill="#682D44" transform="translate(9,7) scale(.583333)" d="M20.5 5A2.5 2.5 0 0 0 18 7.5 2.5 2.5 0 0 0 15.5 5H12v2a3 3 0 0 0 3 3h1.5v1.5H15A4.5 4.5 0 0 1 10.5 7V5H4a4 4 0 0 0-4 4v6a4 4 0 0 0 4 4h11a4 4 0 0 0 4-4v-5h2a3 3 0 0 0 3-3V5Z"/>
+  <text x="29" y="18" fill="#682D44" font-family="system-ui, sans-serif" font-size="11.5" font-weight="650">Docker</text>
+</svg>

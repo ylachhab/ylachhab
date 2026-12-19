@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="28" viewBox="0 0 88 28">
+  <!-- Technology mark from Simple Icons. -->
+  <rect x=".5" y=".5" width="87" height="27" rx="8" fill="#F8E3F0" stroke="#E7B8D1"/>
+  <path fill="#602849" transform="translate(9,7) scale(.583333)" d="M14.314 0L2.3 12 6 15.7 21.684.013h-7.357zm.014 11.072L7.857 17.53l6.47 6.47H21.7l-6.46-6.468 6.46-6.46h-7.37z"/>
+  <text x="29" y="18" fill="#602849" font-family="system-ui, sans-serif" font-size="11.5" font-weight="650">Flutter</text>
+</svg>
