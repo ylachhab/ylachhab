@@ -1,62 +1,50 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-  <img src="./assets/banner-light.svg" alt="Yasmine Lachhab" width="960" height="280">
-</picture>
-
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=B565D9&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Yasmine+%F0%9F%91%8B;Software+engineering+student+%F0%9F%87%B2%F0%9F%87%A6;42+Network+%C2%B7+1337+Coding+School;I+turn+coffee+into+code+%E2%98%95)](https://git.io/typing-svg)
-
-</div>
-
-## `~/whoami`
-
-```bash
-$ whoami
-yasmine_lachhab
-
-$ cat about.txt
-📍 Based in Morocco
-🎓 1337 Coding School (42 Network), common core done, advanced curriculum in progress
-🛠️ Full-stack apps, systems programming, and mobile development
-🧠 Fascinated by how algorithms make decisions under pressure
-🚀 Happiest when something works on the first deploy (rare, but beautiful)
-```
-
-## 🧰 Tech arsenal
-
-**Languages**
-
 <p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,py,js,ts,dart" alt="Languages">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+    <img src="./assets/banner-light.svg" alt="Yasmine Lachhab, software engineering student" width="960">
+  </picture>
 </p>
 
-**Web & mobile**
+**Hi, I’m Yasmine 👋** I’m a software engineering student in Morocco. I’ve completed the common core at **1337 Coding School** (42 Network) and I’m now in the advanced curriculum.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,flutter" alt="Web and mobile">
+I write systems code in **C and C++**, build full-stack web apps, and use **Flutter** for mobile development. I love a fast interface almost as much as a first deploy that works. ☕
+
+## <img src="./assets/terminal.svg" width="22" alt=""> What I’m exploring
+
+<details>
+  <summary>♟️ &nbsp; <strong>Game AI</strong> · How do you choose a move before time runs out?</summary>
+
+With **iterative deepening**, the engine searches one move ahead, saves its best choice, then looks one move deeper. If time runs out mid-search, it can still play the best move from the last round it finished.
+
+</details>
+
+<details>
+  <summary>📱 &nbsp; <strong>Mobile interfaces</strong> · What makes a tap feel instant?</summary>
+
+Tap a heart and it fills in while the app saves your choice. That’s an **optimistic update**. The tricky part is handling a second tap before the first request finishes. The last tap should win, even if the replies arrive out of order.
+
+</details>
+
+<details>
+  <summary>🐳 &nbsp; <strong>Deployment</strong> · Can I run setup twice?</summary>
+
+I’m exploring **idempotence** with Ansible and Docker Compose. The first run should configure a fresh server and start the services. If the configuration hasn’t changed, a second run should leave everything running undisturbed.
+
+</details>
+
+## <img src="./assets/code.svg" width="22" alt=""> My toolkit
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,py,js,ts,dart" width="288" alt="C, C++, Python, JavaScript, TypeScript, Dart">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,flutter" width="141" alt="React, Next.js, Flutter">
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,django,postgres,mongodb,sqlite" width="288" alt="Node.js, Express, Django, PostgreSQL, MongoDB, SQLite">
+  <img src="https://skillicons.dev/icons?i=docker,nginx,ansible,linux,git,vscode" width="288" alt="Docker, Nginx, Ansible, Linux, Git, VS Code">
 </p>
 
-**Backend & data**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,django,postgres,mongodb,sqlite" alt="Backend and data">
-</p>
-
-**Infrastructure & tools**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,nginx,ansible,linux,git,vscode" alt="Infrastructure and tools">
-</p>
-
-## 🔭 Currently exploring
-
-- ♟️ Search algorithms that think fast when the clock is ticking
-- 📱 Mobile interactions that feel smooth and natural
-- 🐳 Making apps painless to deploy and operate
-
-## 📊 GitHub activity
+## <img src="./assets/window.svg" width="22" alt=""> GitHub activity
 
 <p align="center">
   <picture>
@@ -75,9 +63,3 @@ $ cat about.txt
     <img src="https://streak-stats.demolab.com/?user=ylachhab&background=FFF5FA&border=E9CEE0&stroke=E9CEE0&ring=A35E92&fire=A35E92&currStreakNum=793D66&currStreakLabel=793D66&sideNums=714487&sideLabels=4F354D&dates=4F354D&border_radius=14&card_width=495" width="495" alt="Contribution streak">
   </picture>
 </p>
-
-<div align="center">
-
-*"Talk is cheap. Show me the code."* — Linus Torvalds
-
-</div>
