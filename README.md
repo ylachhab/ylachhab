@@ -4,75 +4,80 @@
   <img src="./assets/banner-light.svg" alt="Yasmine Lachhab" width="960" height="280">
 </picture>
 
-# Software engineering
+<div align="center">
 
-I’m Yasmine Lachhab, a software engineering student in Morocco. I completed
-the common core at 1337 Coding School (42 Network) and am continuing the
-advanced curriculum. I build full-stack applications, systems projects, and mobile apps.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=B565D9&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Yasmine+%F0%9F%91%8B;Software+engineering+student+%F0%9F%87%B2%F0%9F%87%A6;42+Network+%C2%B7+1337+Coding+School;I+turn+coffee+into+code+%E2%98%95)](https://git.io/typing-svg)
 
-## Selected work
+</div>
 
-**[Gomoku AI](https://github.com/ylachhab/Gomoku)**<br>
-A browser-based Gomoku game backed by a C++ engine. The engine uses time-limited
-search, and a Node.js WebSocket service connects it to the React board.
+## `~/whoami`
 
-**[Hypertube](https://github.com/Abdellah-ElKacem/The-Hypertube)**<br>
-A team-built media library and streaming app with Next.js and Express.
-I contributed to the Express backend.
+```bash
+$ whoami
+yasmine_lachhab
 
-**[Swifty Protein](https://github.com/naimaelbaz/swifty_protein)**<br>
-A Flutter app for exploring ligands in 3D. I developed parts of the interactive viewer.
+$ cat about.txt
+📍 Based in Morocco
+🎓 1337 Coding School (42 Network), common core done, advanced curriculum in progress
+🛠️ Full-stack apps, systems programming, and mobile development
+🧠 Fascinated by how algorithms make decisions under pressure
+🚀 Happiest when something works on the first deploy (rare, but beautiful)
+```
 
-**[Minishell](https://github.com/ylachhab/minishell)**<br>
-A small Unix shell in C with lexing, expansion, pipes, redirects and built-ins.
+## 🧰 Tech arsenal
 
-## Technical skills
+**Languages**
 
 <p>
-  <img src="./assets/stack/cplusplus.svg" width="61" height="28" alt="C++">
-  <img src="./assets/stack/python.svg" width="91" height="28" alt="Python">
-  <img src="./assets/stack/typescript.svg" width="110" height="28" alt="TypeScript">
-  <img src="./assets/stack/react.svg" width="78" height="28" alt="React">
-  <img src="./assets/stack/flutter.svg" width="88" height="28" alt="Flutter">
-  <img src="./assets/stack/docker.svg" width="90" height="28" alt="Docker">
-  <img src="./assets/stack/postgresql.svg" width="111" height="28" alt="PostgreSQL">
+  <img src="https://skillicons.dev/icons?i=c,cpp,py,js,ts,dart" alt="Languages">
 </p>
 
-<details>
-<summary>Full stack by category</summary>
+**Web & mobile**
 
-<img src="./assets/code.svg" width="16" height="16" alt=""> **Languages** · C, C++, Python, JavaScript, TypeScript, Dart
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,flutter" alt="Web and mobile">
+</p>
 
-<img src="./assets/window.svg" width="16" height="16" alt=""> **Web and mobile** · React, Next.js, Flutter
+**Backend & data**
 
-<img src="./assets/database.svg" width="16" height="16" alt=""> **Backend and data** · Node.js, Express, Django, PostgreSQL, MongoDB, SQLite
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,django,postgres,mongodb,sqlite" alt="Backend and data">
+</p>
 
-<img src="./assets/terminal.svg" width="16" height="16" alt=""> **Infrastructure** · Docker, Nginx, Ansible, Linux, Git
+**Infrastructure & tools**
 
-</details>
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,nginx,ansible,linux,git,vscode" alt="Infrastructure and tools">
+</p>
 
-## Currently exploring
+## 🔭 Currently exploring
 
-I’m interested in how search algorithms make decisions under time limits,
-how to build better mobile interactions, and what makes an application
-straightforward to deploy and operate.
+- ♟️ Search algorithms that think fast when the clock is ticking
+- 📱 Mobile interactions that feel smooth and natural
+- 🐳 Making apps painless to deploy and operate
 
-## GitHub activity
+## 📊 GitHub activity
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ylachhab&amp;bg_color=241729&amp;border_color=59385D&amp;title_color=F3AFD6&amp;text_color=F2E4F1&amp;border_radius=14&amp;show_icons=true&amp;hide_rank=true&amp;icon_color=D0A3FA&amp;custom_title=GitHub+stats&amp;card_width=370&amp;disable_animations=true&amp;line_height=20">
-    <img src="https://github-readme-stats.vercel.app/api?username=ylachhab&amp;bg_color=FFF5FA&amp;border_color=E9CEE0&amp;title_color=793D66&amp;text_color=4F354D&amp;border_radius=14&amp;show_icons=true&amp;hide_rank=true&amp;icon_color=87509C&amp;custom_title=GitHub+stats&amp;card_width=370&amp;disable_animations=true&amp;line_height=20" width="370" alt="GitHub stats for Yasmine Lachhab">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ylachhab&bg_color=241729&border_color=59385D&title_color=F3AFD6&text_color=F2E4F1&border_radius=14&show_icons=true&hide_rank=true&icon_color=D0A3FA&custom_title=GitHub+stats&card_width=370&disable_animations=true&line_height=20">
+    <img src="https://github-readme-stats.vercel.app/api?username=ylachhab&bg_color=FFF5FA&border_color=E9CEE0&title_color=793D66&text_color=4F354D&border_radius=14&show_icons=true&hide_rank=true&icon_color=87509C&custom_title=GitHub+stats&card_width=370&disable_animations=true&line_height=20" width="370" alt="GitHub stats for Yasmine Lachhab">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ylachhab&amp;bg_color=241729&amp;border_color=59385D&amp;title_color=F3AFD6&amp;text_color=F2E4F1&amp;border_radius=14&amp;layout=compact&amp;langs_count=6&amp;custom_title=Most+used+languages&amp;card_width=370&amp;disable_animations=true">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ylachhab&amp;bg_color=FFF5FA&amp;border_color=E9CEE0&amp;title_color=793D66&amp;text_color=4F354D&amp;border_radius=14&amp;layout=compact&amp;langs_count=6&amp;custom_title=Most+used+languages&amp;card_width=370&amp;disable_animations=true" width="370" alt="Most used languages across public repositories">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ylachhab&bg_color=241729&border_color=59385D&title_color=F3AFD6&text_color=F2E4F1&border_radius=14&layout=compact&langs_count=6&custom_title=Most+used+languages&card_width=370&disable_animations=true">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ylachhab&bg_color=FFF5FA&border_color=E9CEE0&title_color=793D66&text_color=4F354D&border_radius=14&layout=compact&langs_count=6&custom_title=Most+used+languages&card_width=370&disable_animations=true" width="370" alt="Most used languages">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ylachhab&amp;background=241729&amp;border=59385D&amp;stroke=59385D&amp;ring=E89BCB&amp;fire=E89BCB&amp;currStreakNum=F3AFD6&amp;currStreakLabel=F3AFD6&amp;sideNums=DDB9FB&amp;sideLabels=F2E4F1&amp;dates=F2E4F1&amp;border_radius=14&amp;card_width=495">
-    <img src="https://streak-stats.demolab.com/?user=ylachhab&amp;background=FFF5FA&amp;border=E9CEE0&amp;stroke=E9CEE0&amp;ring=A35E92&amp;fire=A35E92&amp;currStreakNum=793D66&amp;currStreakLabel=793D66&amp;sideNums=714487&amp;sideLabels=4F354D&amp;dates=4F354D&amp;border_radius=14&amp;card_width=495" width="495" alt="Total contributions, current streak, and longest streak">
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ylachhab&background=241729&border=59385D&stroke=59385D&ring=E89BCB&fire=E89BCB&currStreakNum=F3AFD6&currStreakLabel=F3AFD6&sideNums=DDB9FB&sideLabels=F2E4F1&dates=F2E4F1&border_radius=14&card_width=495">
+    <img src="https://streak-stats.demolab.com/?user=ylachhab&background=FFF5FA&border=E9CEE0&stroke=E9CEE0&ring=A35E92&fire=A35E92&currStreakNum=793D66&currStreakLabel=793D66&sideNums=714487&sideLabels=4F354D&dates=4F354D&border_radius=14&card_width=495" width="495" alt="Contribution streak">
   </picture>
 </p>
+
+<div align="center">
+
+*"Talk is cheap. Show me the code."* — Linus Torvalds
+
+</div>
